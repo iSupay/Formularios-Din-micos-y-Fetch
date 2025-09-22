@@ -1,0 +1,105 @@
+/* Sección principal con gradiente de bienvenida */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  align-items: center;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #EE1C25, #3B4CCA); /* transición de rojo a azul */
+  border-bottom: 1px solid #ddd;
+}
+.hero-content h1 {
+  font-size: 2.2rem;
+  color: #fff; /* contraste sobre el fondo */
+  margin: 0 0 10px;
+}
+.hero-content p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  color: #fdfdfd;
+}
+.hero-image img { max-width: 100%; }
+
+/* Botón principal */
+.btn-cta {
+  display: inline-block;
+  background: #FFCC00; /* amarillo Pikachu */
+  color: #222;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+.btn-cta:hover { background: #ffd633; } /* resalta interacción */
+
+@media(min-width: 900px) { .hero { grid-template-columns: 1fr 1fr; } }
+
+/* Sección de información */
+.about {
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+.about h2 {
+  text-align: center;
+  margin-bottom: 10px;
+  color: #3B4CCA; /* azul Pokémon para títulos */
+}
+.about p {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #222;
+}
+
+/* Tarjetas de información */
+.info-cards { display: grid; gap: 20px; }
+.info-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(15,15,15,0.05);
+  transition: transform 0.2s ease;
+  border-top: 5px solid #EE1C25; /* color distintivo de cada tarjeta */
+}
+.info-card:nth-child(2) { border-color: #3B4CCA; }
+.info-card:nth-child(3) { border-color: #FFCC00; }
+.info-card:nth-child(4) { border-color: #EE1C25; }
+.info-card:hover { transform: translateY(-4px); }
+.info-card i { font-size: 2rem; color: inherit; margin-bottom: 10px; }
+
+@media(min-width: 700px) { .info-cards { grid-template-columns: repeat(2, 1fr); } }
+@media(min-width: 1000px) { .info-cards { grid-template-columns: repeat(4, 1fr); } }
+
+/* Galería de productos */
+.gallery {
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #EE1C25, #3B4CCA); /* coherencia con Hero */
+  border-radius: 12px;
+}
+.gallery h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #fff; /* títulos destacados sobre gradiente */
+}
+.gallery-grid { display: grid; gap: 20px; }
+.gallery-card {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(15,15,15,0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background: #fff; /* resalta cada tarjeta sobre el fondo */
+}
+.gallery-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 12px 24px rgba(15,15,15,0.15);
+}
+.gallery-card img { width: 100%; display: block; }
+
+@media(min-width: 800px) { .gallery-grid { grid-template-columns: repeat(3, 1fr); } }
+
+/* Colores de navegación y pie de página */
+.site-header { background: #EE1C25; color: #fff; }
+.main-nav a { color: #fff; }
+.main-nav a:hover, .main-nav a.active { background: #FFCC00; color: #222; }
+.site-footer { background: #3B4CCA; color: #fff; text-align: center; padding: 20px; }

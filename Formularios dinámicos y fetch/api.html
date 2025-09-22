@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>API - Poké</title>
+  <link rel="stylesheet" href="CSS/global.css" />
+  <link rel="stylesheet" href="CSS/api.css">
+</head>
+<body>
+  <!-- Header / Navegación principal -->
+  <header class="site-header">
+    <div class="logo">Formularios Dinámicos y Fetch</div>
+    <nav class="main-nav">
+      <a href="index.html">Inicio</a>
+      <a href="productos.html">Productos</a>
+      <a href="api.html" class="active">API</a>
+    </nav>
+  </header>
+
+  <!-- Sección principal de controles de la API -->
+  <main class="main-grid">
+    <section class="api-controls">
+      <h1>PokéAPI — Lista de Pokémon</h1>
+      <p>Obteniendo datos desde <em>https://pokeapi.co</em></p>
+      <div class="api-actions">
+        <label>
+          Cantidad
+          <input type="number" id="limit" value="12" min="1" max="60" />
+        </label>
+        <button id="loadBtn">Cargar Pokémon</button>
+      </div>
+    </section>
+
+    <!-- Resultados obtenidos de la API -->
+    <section class="api-results">
+      <div id="pokeGrid" class="cards-grid"></div>
+      <!-- Cada tarjeta se genera dinámicamente con JS al consumir la PokeAPI -->
+    </section>
+  </main>
+
+  <!-- Pie de página / Créditos -->
+  <footer class="site-footer">
+    <small>Formularios Dinámicos y Fetch • García Rubio Arath Arturo - 203784</small>
+  </footer>
+
+  <script src="JS/poke.js"></script>
+</body>
+</html>

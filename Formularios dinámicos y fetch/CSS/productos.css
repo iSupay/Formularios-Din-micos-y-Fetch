@@ -1,0 +1,25 @@
+.products-area .card {
+  background: linear-gradient(180deg, #fff 0%, #f9f9f9 100%);
+  border-top: 4px solid #EE1C25; /* rojo pokebola */
+  box-shadow: 0 8px 20px rgba(15,15,15,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.products-area .card:hover {
+  transform: translateY(-4px) scale(1.02);
+  box-shadow: 0 12px 24px rgba(15,15,15,0.18);
+}
+.products-area {
+  padding: 40px 20px;
+  background: linear-gradient(180deg, #f0f8ff 0%, #e6f7f7 100%);
+}
+.card img {
+  width: 100%;
+  border-radius: 8px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(255,204,0,0.3); /* ligero halo amarillo */
+}

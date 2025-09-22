@@ -1,0 +1,51 @@
+/* Tarjetas de resultados API */
+.api-results .card {
+  background: linear-gradient(180deg, #fff 0%, #f9f9f9 100%); /* gradiente sutil para profundidad */
+  border-radius: var(--radius);
+  padding: 12px;
+  box-shadow: 0 6px 18px rgba(15,15,15,0.04); /* sombra ligera */
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease; /* animación suave al interactuar */
+}
+
+.api-results .card:hover {
+  transform: translateY(-5px) scale(1.02); /* destaca la tarjeta activa */
+  box-shadow: 0 12px 24px rgba(15,15,15,0.15); /* sombra más marcada al pasar el ratón */
+  background: linear-gradient(180deg, #ff0800 0%, #fff 100%); /* efecto visual de resalte */
+}
+
+/* Etiquetas de tipo de Pokémon */
+.type {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  color: #fff;
+  margin-right: 4px;
+}
+.type.fire { background: #EE1C25; }
+.type.water { background: #3B4CCA; }
+.type.electric { background: #FFCC00; color: #222; }
+.type.grass { background: #78C850; }
+.type.ice { background: #98D8D8; color: #222; }
+
+/* Contenedor principal de resultados API */
+.api-results {
+  padding: 40px 20px;
+  background: linear-gradient(180deg, #f0f8ff 0%, #e6f7f7 100%); /* gradiente de fondo para diferenciar sección */
+}
+
+/* Botón para copiar enlace de imagen */
+.copy-btn {
+  background: #FFCC00; /* amarillo destacado */
+  color: #222;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  margin-top: 8px; /* separación con contenido */
+}
+
+.copy-btn:hover {
+  background: #fff; /* retroalimentación visual al pasar el cursor */
+}

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Productos - Formularios Dinámicos</title>
+  <link rel="stylesheet" href="CSS/global.css">
+  <link rel="stylesheet" href="CSS/productos.css"> 
+</head>
+<body>
+  <!-- Header / Navegación principal -->
+  <header class="site-header">
+    <div class="logo">Formularios Dinámicos y Fetch</div>
+    <nav class="main-nav">
+      <a href="index.html">Inicio</a>
+      <a href="productos.html" class="active">Productos</a>
+      <a href="api.html">API</a>
+    </nav>
+  </header>
+
+  <!-- Sección de formulario para agregar productos -->
+  <main class="main-grid">
+    <section class="form-area">
+      <h1>Agregar producto</h1>
+      <form id="productForm">
+        <label>
+          Nombre
+          <input type="text" id="name" required />
+        </label>
+
+        <label>
+          Precio (MXN)
+          <input type="number" id="price" step="0.01" required />
+        </label>
+
+        <label>
+          Imagen (URL)
+          <input type="url" id="image" placeholder="https://..." />
+        </label>
+
+        <label>
+          Categoría
+          <input type="text" id="category" />
+        </label>
+
+        <div class="form-actions">
+          <button type="submit">Agregar producto</button>
+          <button type="button" id="clearBtn">Limpiar</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Sección donde se muestran los productos agregados -->
+    <section class="products-area">
+      <h2>Productos</h2>
+      <div id="productsGrid" class="cards-grid"></div>
+      <!-- Cada tarjeta de producto se genera dinámicamente desde JS -->
+    </section>
+  </main>
+
+  <!-- Pie de página / Créditos -->
+  <footer class="site-footer">
+    <small>Formularios Dinámicos y Fetch • García Rubio Arath Arturo - 203784</small>
+  </footer>
+
+  <!-- Script que maneja la creación y visualización de productos -->
+  <script src="JS/productos.js"></script>
+</body>
+</html>
